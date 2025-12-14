@@ -1,0 +1,442 @@
+.div-header{
+    display: flex;
+    gap: 115px;
+    width: 100%;
+    margin-top: 10px;
+
+}
+.header{
+    position:fixed;
+    top: 0;
+    right: 0;
+    left: 0; 
+    background-color: white;
+    padding: 10px;
+}
+
+.container{
+    max-width: 1090px;
+    margin: auto;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul{
+    display: flex;
+    gap: 35px;
+    text-align: center;
+    color: #2F2F2F;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #2F2F2F;
+
+}
+
+.logo img{
+    margin-top: 15px;
+}
+
+.icone  a{
+    text-decoration: none;
+}
+
+.icone{
+    display: flex;
+    gap: 40px;
+    margin-top: 15px;
+}
+
+h1{
+    
+   font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 32px;
+  color: #A62F75;
+
+
+  
+  
+}
+
+h2{
+    font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 24px;
+  text-align: center;
+}
+
+h3{
+    font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 20px;
+}
+
+ a{
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  font-size: 15px;
+ }
+ p{
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  font-size: 15px;
+ }
+
+ .jumbo{
+    background: url(../uploads/Rectangle\ 2.png);
+    height: 500px;
+    margin-top: 80px;
+ }
+ .cataloge{
+    padding-top: 80px;
+    
+ }
+ .cataloge p{
+    width: 375px;
+    color: #FFFF;
+ }
+
+ 
+ .card{
+    box-shadow: 0 2px 8px rgba(0,0,0, 0.3);
+    background-color: white;
+     transition: transform 0.3s ease;
+      margin-top: 20px;
+
+    
+
+ }
+ .prix{
+  height: 100px;
+ }
+ .card:hover{
+    transform: scale(1.05);
+ }
+
+ .card2{
+   padding-bottom: 12px;
+   padding-left: 10px;
+   padding-right: 10px;
+  
+    background-color:#FFFF;
+ }
+
+
+ .nouveau1 img{
+    width: 100%;
+    object-fit: cover;
+    height: 215px;
+   
+   
+ }
+  .card2 p{
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+  font-size: 15px;
+   
+  }
+
+  .card2 a{
+    margin-top: 15px;
+    
+  }
+
+  .price{
+    color: #A62F75;
+  }
+    .card2 a:hover{
+      background-color: #A62F75;
+    }
+  .voir{
+    display: flex;
+    gap: 5px;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+  }
+  .voir a{
+    text-decoration: none;
+    color: #A62F75;
+    display: block;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+  font-size: 15px;
+
+  }
+
+  .nouveau{
+    padding-top: 50px;
+  }
+
+   .nouveau1{
+    padding: 20px;
+   }
+
+   .prix a{
+    background-color: #2F2F2F;
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:600;
+    font-style: normal;
+    font-size: 15px;
+    padding: 8px;
+    display: block;
+    justify-content: center;
+    text-align: center;
+    border-radius: 5px;
+   }
+
+ .collections{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+
+ }
+
+ .collection1{
+  background: url(../uploads/Rectangle\ 13\ \(1\).png);
+  width: 100%;
+  height: 245px;
+     object-fit: cover;
+    transition: 0.4s ease;
+      position: relative;
+              
+    border-radius: 15px;
+    overflow: hidden;
+ }
+
+ .collection2{
+  background: url(../uploads/Rectangle\ 14.png);
+    width: 100%;
+    height: 245px;
+     object-fit: cover;
+    transition: 0.4s ease;
+      position: relative;
+              
+    border-radius: 15px;
+    overflow: hidden;
+ }
+ .collection3{
+  background: url(../uploads/Rectangle\ 15\ \(1\).png);
+    width: 100%;
+  height: 245x;
+     object-fit: cover;
+    transition: 0.4s ease;
+      position: relative;
+              
+    border-radius: 15px;
+    overflow: hidden;
+ }
+ .collection h3{
+  text-align: center;
+  color: #A62F75;
+  
+ }
+
+
+.collection1::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);  /* Overlay léger */
+    transition: 0.3s;
+    z-index: 1; /* en dessous du texte */
+}
+.collection2::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);  /* Overlay léger */
+    transition: 0.3s;
+    z-index: 1; /* en dessous du texte */
+}
+.collection3::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);  /* Overlay léger */
+    transition: 0.3s;
+    z-index: 1; /* en dessous du texte */
+}
+
+/* Texte au centre */
+.collection1 h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0207E;          /* rose de ta maquette */
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 2;              /* au-dessus de l’overlay */
+    margin: 0;
+}
+.promo-banner {
+    background: #A62F75;
+    color: white;
+    text-align: center;
+    padding:20px;
+    margin-bottom: 50px;
+    font-size: 14px;
+}
+
+
+.collection2 h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0207E;          /* rose de ta maquette */
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 2;              /* au-dessus de l’overlay */
+    margin: 0;
+}
+.collection3 h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C0207E;          /* rose de ta maquette */
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 2;              /* au-dessus de l’overlay */
+    margin: 0;
+}
+/* Effet hover (pro) */
+.collection1:hover {
+    transform: scale(1.05);
+}
+.collection2:hover  {
+    transform: scale(1.05);
+}
+.collection2:hover  {
+    transform: scale(1.05);
+}
+
+.collection1:hover::after {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.collection2:hover::after {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.collection3:hover::after {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.collection{
+  
+  margin-top: 20px;
+  padding-top: 20px;
+}
+
+.testimonials {
+    padding: 60px 6%;
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.test-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+    font-style: italic;
+}
+
+.test-card span {
+    margin-top: 10px;
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    color:#A62F75;
+}
+
+.newsletter {
+    padding: 60px 6%;
+    text-align: center;
+    background: #f7dde284;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 260px;
+    border: none;
+    border-radius: 30px;
+    margin-right: 10px;
+}
+
+.newsletter button {
+    padding: 12px 22px;
+    background: #A62F75;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+footer {
+    background: #2F2F2F;
+    color: white;
+    padding: 60px 6% 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #A62F75;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 40px;
+    opacity: 0.6;
+    color: #FFFF;
+}
