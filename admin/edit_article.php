@@ -54,12 +54,12 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>✏️ Modifier un article</title>
+    <title> Modifier un article</title>
     <link rel="stylesheet" href="edit.css">
 </head>
 <body>
 <header>
-    <h1>✏️ Modifier un article</h1>
+    <h1> Modifier un article</h1>
 </header>
 
 <div class="container">

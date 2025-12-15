@@ -1,5 +1,7 @@
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* { 
+    margin: 0; padding: 0; box-sizing: border-box;
+ }
         body { font-family: Arial, sans-serif; background: #FFFF; }
         
         header {
@@ -79,4 +81,12 @@
         }
         tr{
             color: #2f2f2f;
+        }
+
+        tr:hover{
+            background-color:#f7dde284;
+        }
+
+        h2{
+            text-align: center;
         }

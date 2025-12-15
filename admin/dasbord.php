@@ -32,7 +32,7 @@ $articles = $article->getAll();
 
     <div class="container">
         <h2>Gestion des Articles</h2>
-        <a href="add_article.php" class="btn-add">➕ Ajouter un article</a>
+        <a href="add_article.php" class="btn-add"> Ajouter un article</a>
         
         <table>
             <thead>
@@ -90,13 +90,13 @@ $articles = $article->getAll();
 
                         <td class="actions">
                             <a href="edit_article.php?id=<?php echo (int)$row['id']; ?>" class="btn-edit">
-                                ✏️ Modifier
+                                 Modifier
                             </a>
 
                             <a href="delete_article.php?id=<?php echo (int)$row['id']; ?>"
                             class="btn-delete"
                             onclick="return confirm('Êtes-vous sûr de vouloir supprimer cet article ?')">
-                                🗑️ Supprimer
+                                 Supprimer
                             </a>
                         </td>
                     </tr>

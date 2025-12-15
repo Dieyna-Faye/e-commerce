@@ -44,7 +44,7 @@ $nouveautes = $articleModel->getLatest(4);
             <div class="menu">
                 <ul>
                     <li><a href="acceuil.php">Acceuil</a></li>
-                    <li><a href="/nouveaute.php">Nouveautes</a></li>
+                    <li><a href="nouveaute.php">Nouveautes</a></li>
                     <li><a href="Categorie.php">Categorie</a></li>
                     <li><a href="">Boutique</a></li>
                     <li><a href="">Contact</a></li>

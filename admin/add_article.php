@@ -55,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
 
 <header>
-    <h1>➕ Ajouter un article</h1>
+    <h1>Ajouter un article</h1>
 </header>
 
 <div class="container">
